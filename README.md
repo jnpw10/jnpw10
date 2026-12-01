@@ -1,7 +1,7 @@
-<h1 align="center">👋 Hey, I'm Jan</h1>
+<h1 align="center">👋 Hey, I'm Jan. A</h1>
 
 <h3 align="center">
-  A&nbsp;<img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=700&size=25&duration=4000&pause=500&color=F7F7F7&vCenter=true&width=600&lines=Full+Stack+Developer+from+Germany...;Self-employed+individual+in+the+IT+field...;Experienced+Developer+for+Discord+Applications...;Former+FiveM+Server+Owner+and+Developer..." alt="Typing SVG" />
+  &nbsp;<img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=700&size=25&duration=4000&pause=500&color=F7F7F7&vCenter=true&width=600&lines=Full+Stack+Developer+from+Germany...;Self-employed+individual+in+the+IT+field...;Experienced+Developer+for+Discord+Applications...;Former+FiveM+Server+Owner+and+Developer..." alt="Typing SVG" />
 </h3>
 
 
